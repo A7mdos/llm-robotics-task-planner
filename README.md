@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository presents a sophisticated simulation environment for the Franka Emika Panda robot within Webots, designed to advance research in dynamic task planning. At its core, this project explores a novel hybrid approach that synergizes Large Language Models (LLMs) with affordance-based robotics. It serves as a tangible implementation of the key findings from the Bachelor's thesis, "Integrating Large Language Models with Reasoning for Smart Robotic Task Planning," demonstrating how intelligent agents can effectively navigate and perform complex tasks in dynamic, simulated environments.
+This repository presents a simulation environment for the Franka Emika Panda robot within Webots, designed to advance research in dynamic task planning. At its core, this project explores a novel hybrid approach that synergizes Large Language Models (LLMs) with affordance-based robotics. It serves as a tangible implementation of the key findings from the Bachelor's thesis, "Integrating Large Language Models with Reasoning for Smart Robotic Task Planning," demonstrating how intelligent agents can effectively navigate and perform complex tasks in dynamic, simulated environments.
 
 ## Features
 
@@ -137,7 +137,7 @@ We envision several exciting avenues for future development:
 
 ## Authors
 
-*   **Ahmed Osman Ibrahim** (Email: a7mdos1999@gmail.com)
+*   **Ahmed Osman Ibrahim** (Email: ahmed.o.a.ibrahim@gmail.com)
 *   **Obada Abdalbadee Siralkhatim** (Email: obadabadee.pro@gmail.com)
 
 ## References
